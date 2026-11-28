@@ -37,3 +37,4 @@ Backend del proyecto **Pastelería Mil Sabores**. Esta etapa representa la evolu
 | `GET/POST/PUT/DELETE` | `/api/usuarios/**` | `ADMIN` | Gestión CRUD completa de usuarios |
 | `POST` | `/api/pedidos` | Autenticado | Procesa la compra del carrito y descuenta el stock |
 
+Autores: Todos los contribuidores del repositorio 
